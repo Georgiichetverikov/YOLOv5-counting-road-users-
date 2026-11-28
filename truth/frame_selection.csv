@@ -1,21 +1,21 @@
 video_id,frame,time_s,group,reason,checked
-tune,108,3.60,uniform,midpoint of interval 1/8,not_yet_confirmed
-tune,324,10.80,uniform,midpoint of interval 2/8,not_yet_confirmed
-tune,540,18.00,uniform,midpoint of interval 3/8,not_yet_confirmed
-tune,756,25.20,uniform,midpoint of interval 4/8,not_yet_confirmed
-tune,973,32.43,uniform,midpoint of interval 5/8,not_yet_confirmed
-tune,1189,39.63,uniform,midpoint of interval 6/8,not_yet_confirmed
-tune,1405,46.83,uniform,midpoint of interval 7/8,not_yet_confirmed
-tune,1621,54.03,uniform,midpoint of interval 8/8,not_yet_confirmed
-tune,460,15.33,challenging_candidate,pedestrians close to tall post; possible occlusion,not_yet_confirmed
-tune,860,28.67,challenging_candidate,several distant cyclists and pedestrians,not_yet_confirmed
-test,111,3.70,uniform,midpoint of interval 1/8,not_yet_confirmed
-test,334,11.13,uniform,midpoint of interval 2/8,not_yet_confirmed
-test,557,18.57,uniform,midpoint of interval 3/8,not_yet_confirmed
-test,780,26.00,uniform,midpoint of interval 4/8,not_yet_confirmed
-test,1003,33.43,uniform,midpoint of interval 5/8,not_yet_confirmed
-test,1226,40.87,uniform,midpoint of interval 6/8,not_yet_confirmed
-test,1449,48.30,uniform,midpoint of interval 7/8,not_yet_confirmed
-test,1672,55.73,uniform,midpoint of interval 8/8,not_yet_confirmed
-test,850,28.33,challenging_candidate,partly cut-off foreground car and distant traffic,not_yet_confirmed
-test,1100,36.67,challenging_candidate,foreground cars and small distant objects,not_yet_confirmed
+tune,108,3.60,uniform,midpoint of interval 1/8,annotated
+tune,324,10.80,uniform,midpoint of interval 2/8,annotated
+tune,540,18.00,uniform,midpoint of interval 3/8,annotated
+tune,756,25.20,uniform,midpoint of interval 4/8,annotated
+tune,973,32.43,uniform,midpoint of interval 5/8,annotated
+tune,1189,39.63,uniform,midpoint of interval 6/8,annotated
+tune,1405,46.83,uniform,midpoint of interval 7/8,annotated
+tune,1621,54.03,uniform,midpoint of interval 8/8,annotated
+tune,460,15.33,challenging_candidate,pedestrians close to tall post; possible occlusion,annotated
+tune,860,28.67,challenging_candidate,several distant cyclists and pedestrians,annotated
+test,111,3.70,uniform,midpoint of interval 1/8,annotated
+test,334,11.13,uniform,midpoint of interval 2/8,annotated
+test,557,18.57,uniform,midpoint of interval 3/8,annotated
+test,780,26.00,uniform,midpoint of interval 4/8,annotated
+test,1003,33.43,uniform,midpoint of interval 5/8,annotated
+test,1226,40.87,uniform,midpoint of interval 6/8,annotated
+test,1449,48.30,uniform,midpoint of interval 7/8,annotated
+test,1672,55.73,uniform,midpoint of interval 8/8,annotated
+test,850,28.33,challenging_candidate,partly cut-off foreground car and distant traffic,annotated
+test,1100,36.67,challenging_candidate,foreground cars and small distant objects,annotated
