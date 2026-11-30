@@ -1,0 +1,5 @@
+video,direction,count
+tune,left_to_right,8
+tune,right_to_left,4
+test,left_to_right,13
+test,right_to_left,2
