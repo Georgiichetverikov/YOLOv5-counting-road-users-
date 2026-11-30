@@ -10,3 +10,11 @@ truth/frames/
 truth/preview_*.jpg
 truth/control_line_*.png
 *.pt
+*.py[cod]
+._*
+__MACOSX/
+results/*.mp4
+results/yolov5_test/
+results/yolov5_tune/
+results/archive/
+results/yolov5_20_frames/
