@@ -83,6 +83,13 @@ def main() -> None:
     out_dir = ROOT / "results"
     out_dir.mkdir(exist_ok=True, parents=True)
     axis = "x" if args.orientation == "vertical" else "y"
+
+    line_ratio = args.line_x if args.orientation == "vertical" else args.line_y
+    suffix = f"{args.orientation}_{axis}{round(line_ratio * 100):03d}"
+
+    out_video = out_dir / f"tracking_{source.stem}_{suffix}.mp4"
+    out_csv = out_dir / f"crossings_{source.stem}_{suffix}.csv"
+
     writer = cv2.VideoWriter(str(out_video), cv2.VideoWriter_fourcc(*"mp4v"), fps, (width, height))
     if not writer.isOpened():
         cap.release()
